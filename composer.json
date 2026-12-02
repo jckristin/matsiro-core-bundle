@@ -1,0 +1,15 @@
+{
+    "name": "matsiro/core-bundle",
+    "type": "symfony-bundle",
+    "version": "1.0.x-dev",
+    "autoload": {
+        "psr-4": {
+            "Matsiro\\CoreBundle\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.4",
+        "doctrine/orm": "^3.0",
+        "symfony/framework-bundle": "^8.0"
+    }
+}
